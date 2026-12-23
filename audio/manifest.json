@@ -1,0 +1,260 @@
+[
+  {
+    "path": "audio/sfx/catastrophic_finale_01.mp3",
+    "seconds": 12.0,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/celestial_crescendo_01.mp3",
+    "seconds": 11.5,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/celestial_crescendo_02.mp3",
+    "seconds": 11.5,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/celestial_crescendo_03.mp3",
+    "seconds": 11.5,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/crystal_cascade_01.mp3",
+    "seconds": 4.01,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/crystal_cascade_02.mp3",
+    "seconds": 4.01,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/enchanted_detonation_01.mp3",
+    "seconds": 10.08,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/enchanted_detonation_02.mp3",
+    "seconds": 10.08,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/legendary_arrival_01.mp3",
+    "seconds": 4.01,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_atmosphere_01.mp3",
+    "seconds": 20.02,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_atmosphere_02.mp3",
+    "seconds": 20.02,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_atmosphere_03.mp3",
+    "seconds": 20.02,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_atmosphere_04.mp3",
+    "seconds": 20.02,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_charge_01.mp3",
+    "seconds": 5.02,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_charge_02.mp3",
+    "seconds": 5.02,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_charge_03.mp3",
+    "seconds": 5.02,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_enhanced_game_state_01.mp3",
+    "seconds": 30.0,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_enhanced_game_state_02.mp3",
+    "seconds": 30.0,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_enhanced_game_state_03.mp3",
+    "seconds": 30.0,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_enhanced_game_state_04.mp3",
+    "seconds": 30.0,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_impact_01.mp3",
+    "seconds": 8.02,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_pulse_01.mp3",
+    "seconds": 3.0,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_pulse_02.mp3",
+    "seconds": 3.0,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/sfx/supernova_pulse_03.mp3",
+    "seconds": 3.0,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/ascension.mp3",
+    "seconds": 1.39,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/brilliant.mp3",
+    "seconds": 1.28,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/cascade.mp3",
+    "seconds": 1.7,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/celestial_storm.mp3",
+    "seconds": 2.09,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/chain_reaction.mp3",
+    "seconds": 1.62,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/cosmic_shift.mp3",
+    "seconds": 1.62,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/extraordinary.mp3",
+    "seconds": 1.7,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/game_start.mp3",
+    "seconds": 3.21,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/hyper_frenzy.mp3",
+    "seconds": 2.09,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/level_complete.mp3",
+    "seconds": 2.09,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/limit_break.mp3",
+    "seconds": 1.62,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/magnificent.mp3",
+    "seconds": 1.78,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/maximum_overdrive.mp3",
+    "seconds": 2.82,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/perfect_cascade.mp3",
+    "seconds": 2.09,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/spectacular.mp3",
+    "seconds": 1.86,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/supernova.mp3",
+    "seconds": 1.86,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/total_eclipse.mp3",
+    "seconds": 2.74,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/unleashed.mp3",
+    "seconds": 1.86,
+    "valid": true,
+    "duplicate": false
+  },
+  {
+    "path": "audio/voice/unstoppable.mp3",
+    "seconds": 2.01,
+    "valid": true,
+    "duplicate": false
+  }
+]
