@@ -7,7 +7,7 @@ Goal: build a genuine audience and reach the account's LIVE eligibility threshol
 ## Roadmap
 - [ ] M0.1 Brand foundation — branding approved; registration and username blocked until verification is available.
 - [ ] M0.2 Content toolkit — overlay studio and launch kit implemented; export testing pending.
-- [ ] M0.3 First content batch — timed recording presets and captions implemented in Creator Studio; finished clips and review pending.
+- [x] M0.3 First content batch — three staged actual-engine MP4s rendered; visuals and file format checked. Await creator review before publishing.
 - [ ] M0.4 Public launch — publish and engage.
 - [ ] M0.5 Creator Mode — promoted ahead of launch: integrated isolated game session, timed presets, selectable wonder, portrait canvas and audio capture. Code committed; browser verification pending.
 - [ ] M0.6 Founding 50 — opt-in player recognition, milestone celebrations.
@@ -37,5 +37,11 @@ Marketing files stay in this directory; the game has an explicit creator-only AP
 - Open `marketing/creator.html` after Pages deployment. The game engine is embedded in an isolated promotional session. No screen sharing or account login required.
 - Meet Cascade: 17 seconds; Chaos: 15 seconds; Discovery Files: 20 seconds (Phoenix recommended first). Presets use actual game effects and label staged demonstrations.
 - Choose preset; preview; record and download. Use MP4 if supported; WebM fallback. Inspect playback and sound before posting. Timing is staged, but physics are randomized.
-- Offline launch edition prepared separately (three presets, Phoenix artwork and relevant audio assets). GitHub Pages returned 404 on the first checks; local browser binary unavailable. Syntax checked, interactive test and finished videos still outstanding.
+- Offline launch edition prepared separately with embedded Phoenix and Stellar Overload art and relevant audio assets. GitHub Pages returned 404 on the first checks; local browser binary unavailable. JavaScript syntax checked and isolated game simulation tested during rendering; direct browser recording still requires an interactive test.
 - Account is still awaiting phone verification; no need to delay production.
+
+## First content batch — 2026-12-29
+- 001 Meet Cascade (~17s)
+- 002 Cascade Chaos (~15s)
+- 003 Phoenix Discovery (~20s)
+- Actual engine run at simulated 60Hz, 30fps output, portrait 1080×1920 H.264/AAC. Source artwork and sound effects reused; procedural collision sound events mixed offline. Reviewed sampled frames, format, and audio levels. Videos kept in the creator's private saved files, not committed to the public repository.
