@@ -1,16 +1,16 @@
 # Cascade — Road to LIVE
 
-Marketing version M0.5 | 2026-12-29
+Marketing version M0.6 | 2026-12-30
 
-Goal: build a genuine audience and reach the account's LIVE eligibility threshold (target 50 followers; verify in app). No purchased followers or paid promotion initially.
+Goal: build a genuine audience and reach the account's LIVE eligibility threshold (50 genuine followers as first campaign checkpoint; actual local LIVE requirements and desktop access must be verified in app). No purchased followers or paid promotion initially.
 
 ## Roadmap
-- [ ] M0.1 Brand foundation — branding approved; registration and username blocked until verification is available.
-- [ ] M0.2 Content toolkit — overlay studio and launch kit implemented; export testing pending.
-- [x] M0.3 First content batch — three staged actual-engine MP4s rendered; visuals and file format checked. Await creator review before publishing.
-- [ ] M0.4 Public launch — publish and engage.
+- [ ] M0.1 Brand foundation — updated v0.9.7-logo profile avatar and identity ready; registration/handle verification owned by creator.
+- [x] M0.2 Content toolkit — portrait promotional graphics, avatar, captions and January launch playbook prepared. Creator Studio browser recording verification remains separate.
+- [x] M0.3 Content bank — seven clips total (001–003 older, 004–007 v0.9.7 snapshot), with 4 new spoiler-conscious staged actual-engine MP4s. Visual and format checks complete; creator review before publishing.
+- [ ] M0.4 Public launch — launch target Jan 1–2 subject to confirmed TikTok mobile LIVE, desktop broadcast permission and development chat dry run. Post calendar and organic growth strategy prepared; account and posting owned by creator.
 - [ ] M0.5 Creator Mode — promoted ahead of launch: integrated isolated game session, timed presets, selectable wonder, portrait canvas and audio capture. Code committed; browser verification pending.
-- [ ] M0.6 Founding 50 — opt-in player recognition, milestone celebrations.
+- [ ] M0.6 Initial followers — 10/25/50 launch checkpoints; scale toward actual eligibility threshold. No paid/purchased followers or unimplemented recognition promises.
 - [ ] M1.0 First official LIVE — verify access, test stream, announce launch.
 
 ## Identity
@@ -31,7 +31,7 @@ Satisfying gameplay, wonder discoveries, development updates, community choices,
 Capture gameplay; crop to vertical; keep important text clear of platform UI; check audio rights; label simulated chat; export; caption; publish; track views, follows, comments and retention. Aim for 1–2 posts daily when sustainable.
 
 ## Development boundary
-Marketing files stay in this directory; the game has an explicit creator-only API (index.html?creator=1) with an in-memory storage shim. Normal play uses existing preferences and permanent archive. Creator Mode must not disrupt normal gameplay. Do not claim live integration is working until tested.
+Marketing is separate from technical development. The development chat owns gameplay, levels, graphics, animations, audio and technical integration. Marketing reads existing game/Creator Studio snapshots only and does not modify gameplay or promise integration before verification.
 
 ## Creator Studio — first production pass
 - Open `marketing/creator.html` after Pages deployment. The game engine is embedded in an isolated promotional session. No screen sharing or account login required.
@@ -45,3 +45,8 @@ Marketing files stay in this directory; the game has an explicit creator-only AP
 - 002 Cascade Chaos (~15s)
 - 003 Phoenix Discovery (~20s)
 - Actual engine run at simulated 60Hz, 30fps output, portrait 1080×1920 H.264/AAC. Source artwork and sound effects reused; procedural collision sound events mixed offline. Reviewed sampled frames, format, and audio levels. Videos kept in the creator's private saved files, not committed to the public repository.
+
+## Launch sprint deliverables — 2026-12-30
+- Private launch pack: new clips 004 One Ball No Paddle, 005 Laser or Shockwave, 006 29 Secrets, 007 Arcade Opening Soon; six branded graphics; practical calendar, captions, profile/pins, LIVE titles/descriptions, viewer instructions, organic acquisition, first-stream run of show and repeatable post-stream content strategy.
+- All new clips use v0.9.7 real engine and Creator Mode test actions; no new named wonders are revealed, and the promotional capture hides discovery title/notice overlays and named wonder audio to preserve anticipation. No game changes made for this sprint.
+- Public launch date is not guaranteed. Final eligibility/desktop/technical validation and creator approval are pending. Public copy says opening soon before confirmation.
